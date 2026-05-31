@@ -1,0 +1,13 @@
+{
+  "name": "dicky-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot that shares Dicky's greatest hits.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^17.4.2"
+  }
+}
